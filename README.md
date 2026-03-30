@@ -16,5 +16,4 @@ A Pokémon TCG card explorer built with React and Redux Toolkit.
 - Pokémon TCG API
 
 ## Links
-- GitHub: 
-- Live Site: 
+- Live Site: https://pokemon-tcg-zeta-kohl.vercel.app/
